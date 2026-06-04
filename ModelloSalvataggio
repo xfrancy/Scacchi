@@ -1,0 +1,24 @@
+tcadr ct   
+pppp ppp
+        
+  a p       scacchiera
+   P    
+     C  
+PPP PPPP
+TCADRA T  
+4           turno corrente
+0           ultimo turno con cattura/mossa pedone
+true        ce il bot
+2           difficoltà (profondità del bot)
+0           riga mossa 1
+0           colonna mossa 1
+1           riga mossa 2
+1           colonna mossa 2
+true        puo arroccare del primo pezzo
+true        puo arroccare del secondo pezzo
+true        puo arroccare del terzo pezzo
+true        puo arroccare del quarto pezzo
+true        puo arroccare del quinto pezzo
+true        puo arroccare del sesto pezzo
+
+colore selezione #a8a100
